@@ -746,7 +746,7 @@ The default Alchemy profile is `default` when `--profile` is omitted.
 
 Worker API authentication is separate from Alchemy's Cloudflare login.
 
-The default deployment is open. To enable Bearer-token authentication, set a non-empty `CF_GAMEDIG_AUTH_TOKEN` in the environment running Alchemy. `alchemy.run.ts` reads it with `Config.redacted(...)`, so the resolved Worker binding is treated as secret configuration rather than committed source text.
+The default deployment is open. To enable Bearer-token authentication, set a non-empty `CF_GAMEDIG_AUTH_TOKEN` in the environment running Alchemy. `alchemy.run.ts` reads it with `Config.Redacted(...)`, so the resolved Worker binding is treated as secret configuration rather than committed source text.
 
 Bash / WSL:
 

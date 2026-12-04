@@ -1,6 +1,6 @@
+import type { InferEnv } from "@alchemy.run/cloudflare";
 import { Container, getContainer } from "@cloudflare/containers";
 import type { StopParams } from "@cloudflare/containers";
-import type { InferEnv } from "alchemy/Cloudflare";
 
 import { makeHttpLogPresentation } from "@/http-logging.ts";
 import type { HttpCompletionMetadata } from "@/request-correlation.ts";
